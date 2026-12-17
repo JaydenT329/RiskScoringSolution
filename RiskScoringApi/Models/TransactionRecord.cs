@@ -1,6 +1,11 @@
 namespace RiskScoringApi.Models;
 
-public class TransactionRecord
+// database table schema
+
+// contains all fields, including server generated ones
+
+
+public class TransactionRecord // use class rather than record bc class is mutable, so it can track changes, populate field from datables
 {
     public Guid Id {get; set;} = Guid.NewGuid();
     public string AccountId {get; set;} = string.Empty;
