@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RiskScoringApi.Tests/RiskScoringApi.Tests.csproj" />
+  <Project Path="RiskScoringApi/RiskScoringApi.csproj" />
+</Solution>

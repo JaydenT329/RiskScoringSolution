@@ -1,0 +1,11 @@
+@RiskScoringApi_HostAddress = http://localhost:5012
+
+GET {{RiskScoringApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{RiskScoringApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
